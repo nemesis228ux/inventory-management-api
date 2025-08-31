@@ -1,0 +1,32 @@
+# Environnement
+venv/
+.venv/
+
+# fichier compilé
+__pycahe__/
+*.pyc
+*.pyo
+*.pyd
+
+# base sqlite
+*.sqlite
+*.db
+
+# cache test
+.pytest_cache/
+.covarage
+htmlcov
+
+# fichier generer
+*.log
+*.pot
+*.mo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# autres
+.DB_store

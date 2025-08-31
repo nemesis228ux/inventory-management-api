@@ -1,0 +1,9 @@
+flask
+flask-SQLAlchemy
+flask-restful
+flask-Marshmallow
+marshmallow-SQLAlchemy
+flask-jwt-extended
+PyMySQL
+pytest
+pytest-flask
